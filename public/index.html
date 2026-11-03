@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TECNOVISION 2026 | Samrat Ashok Technological Institute (SATI), Vidisha</title>
+  <meta name="description" content="Official website for TECNOVISION 2026 at Samrat Ashok Technological Institute (SATI), Vidisha. Challenge the Vision. Change the World. 2–3 December 2026.">
+  
+  <!-- Modern Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-dark">
+
+  <!-- Top Navigation Bar (Strict 3-Zone Contract with college logo in extreme top-left corner) -->
+  <header class="top-navbar">
+    <div class="nav-container">
+      
+      <!-- Zone 1: College logo in the extreme top-left corner & brand wordmark -->
+      <a href="#hero" class="brand-link" id="brandWordmark">
+        <img src="SATI logo jpg.jpg" alt="SATI Logo" class="nav-college-logo">
+        <span class="brand-title">TECNOVISION <span class="brand-year">2026</span></span>
+      </a>
+
+      <!-- Zone 2: Concise navigation links -->
+      <nav class="nav-links" id="mainNavLinks">
+        <a href="#events" class="nav-link">Events</a>
+        <a href="#schedule" class="nav-link">2-Day Schedule</a>
+        <a href="#clubs" class="nav-link">Organizing Clubs</a>
+        <a href="#register" class="nav-link">Register</a>
+        <a href="#contact" class="nav-link">Campus Desk</a>
+      </nav>
+
+      <!-- Zone 3: Primary Action & SATI Login -->
+      <div class="nav-actions">
+        <button type="button" class="btn-login" id="openLoginBtn" aria-label="SATI Club Admin Login">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>
+          <span>SATI Login</span>
+        </button>
+
+        <a href="#register" class="btn-primary">Register Free</a>
+
+        <!-- Mobile hamburger toggle -->
+        <button type="button" class="mobile-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#events" class="mobile-link">Events</a>
+      <a href="#schedule" class="mobile-link">2-Day Schedule</a>
+      <a href="#clubs" class="mobile-link">Organizing Clubs</a>
+      <a href="#register" class="mobile-link">Delegate Registration</a>
+      <a href="#contact" class="mobile-link">Campus Desk</a>
+      <button type="button" class="mobile-link mobile-login-btn" id="mobileLoginBtn">
+        SATI Club Admin Portal
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Website Content Container -->
+  <div id="publicView">
+    
+    <!-- Hero Section prominently featuring SATI Logo -->
+    <section id="hero" class="hero-section">
+      <div class="hero-bg-glow"></div>
+      <div class="container hero-container">
+        
+        <!-- College Logo Prominently Featured in Hero -->
+        <div class="hero-logo-box">
+          <img src="SATI logo jpg.jpg" alt="SATI Logo" class="hero-college-logo">
+        </div>
+
+        <!-- Institutional Tag -->
+        <div class="institute-banner">
+          <span class="inst-pill">Estd. 1960</span>
+          <span class="sep">·</span>
+          <span>Autonomous Grant-in-Aid Institution</span>
+          <span class="sep">·</span>
+          <span>Govt. of Madhya Pradesh</span>
+        </div>
+
+        <h2 class="institute-name">
+          Samrat Ashok Technological Institute (SATI), Vidisha
+        </h2>
+        <div class="campus-sub">
+          <svg class="icon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Vidisha, Madhya Pradesh, India</span>
+        </div>
+
+        <!-- Festival Title Lockup -->
+        <h1 class="hero-title">
+          TECNOVISION <span class="highlight-mono">2026</span>
+        </h1>
+
+        <!-- MANDATORY Tagline directly under festival title -->
+        <p class="hero-tagline">
+          &ldquo;Challenge the Vision. Change the World.&rdquo;
+        </p>
+
+        <!-- Brief festival description -->
+        <p class="hero-desc">
+          Central India&apos;s annual technological symposium uniting robotics engineers, hardware innovators, programmers, and cultural performers across the SATI campus.
+        </p>
+
+        <!-- Dates Strip -->
+        <div class="dates-strip">
+          <div class="date-chip">
+            <svg class="icon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            <strong>2 December 2026 – 3 December 2026</strong>
+          </div>
+          <span class="sep">|</span>
+          <div class="date-chip">
+            <svg class="icon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>SATI Campus Arenas & Labs</span>
+          </div>
+        </div>
+
+        <!-- Quick CTA Buttons -->
+        <div class="hero-ctas">
+          <a href="#register" class="btn-primary btn-large">Register Now</a>
+          <a href="#events" class="btn-secondary">Explore Events</a>
+          <a href="#schedule" class="btn-outline">View 2-Day Schedule</a>
+        </div>
+
+        <!-- Working Live Countdown Timer Targeting Dec 2, 2026 -->
+        <div class="countdown-card">
+          <div class="countdown-header">
+            <span class="pulse-indicator"></span>
+            <span>Countdown to Opening Ceremony (2 December 2026, 09:00 AM IST)</span>
+          </div>
+          <div class="timer-grid">
+            <div class="timer-unit">
+              <span class="unit-val" id="daysVal">00</span>
+              <span class="unit-label">Days</span>
+            </div>
+            <div class="timer-unit">
+              <span class="unit-val" id="hoursVal">00</span>
+              <span class="unit-label">Hours</span>
+            </div>
+            <div class="timer-unit">
+              <span class="unit-val" id="minsVal">00</span>
+              <span class="unit-label">Minutes</span>
+            </div>
+            <div class="timer-unit">
+              <span class="unit-val highlight-timer" id="secsVal">00</span>
+              <span class="unit-label">Seconds</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="section-events">
+      <div class="container">
+        
+        <div class="section-head">
+          <div class="kicker">OFFICIAL SCHEDULE & DISCIPLINES</div>
+          <h2 class="section-title">Festival Events</h2>
+          <p class="section-subtitle">
+            Curated competitions across robotics battlegrounds, working models, algorithmic debugging, research papers, music jam, and dance.
+          </p>
+        </div>
+
+        <!-- Filters & Search Bar -->
+        <div class="events-toolbar">
+          <div class="category-filters" id="categoryFilters">
+            <button class="filter-btn active" data-category="all">All Arenas</button>
+            <button class="filter-btn" data-category="Robotics">Robotics</button>
+            <button class="filter-btn" data-category="Coding & Algorithms">Coding Club</button>
+            <button class="filter-btn" data-category="Engineering & Innovation">Engineering Models</button>
+            <button class="filter-btn" data-category="Research & Academics">Research Papers</button>
+            <button class="filter-btn" data-category="Cultural & Music">Music & Jamming</button>
+            <button class="filter-btn" data-category="Cultural & Performance">Dance Competition</button>
+          </div>
+
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="text" id="eventSearchInput" placeholder="Search event, club, or venue..." autocomplete="off">
+          </div>
+        </div>
+
+        <!-- Events Grid (Rendered dynamically via script.js from /api/events) -->
+        <div class="events-grid" id="eventsGrid">
+          <div class="loading-state">
+            <div class="spinner"></div>
+            <p>Fetching official festival events from SATI server...</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Schedule Section (Visually Accommodating Overlapping Events) -->
+    <section id="schedule" class="section-schedule">
+      <div class="container">
+        
+        <div class="section-head">
+          <div class="kicker">CHRONOLOGICAL & CONCURRENT TRACKS</div>
+          <h2 class="section-title">2-Day Festival Timeline</h2>
+          <p class="section-subtitle">
+            Interactive schedule visually accommodating simultaneous overlapping sessions across SATI campus facilities without conflicts.
+          </p>
+        </div>
+
+        <!-- Day Selector Tabs -->
+        <div class="day-switcher">
+          <button class="day-tab active" id="day1Tab" data-day="1">
+            <span>Day 1</span>
+            <small>Wednesday, 2 December 2026</small>
+          </button>
+          <button class="day-tab" id="day2Tab" data-day="2">
+            <span>Day 2</span>
+            <small>Thursday, 3 December 2026</small>
+          </button>
+        </div>
+
+        <!-- Simultaneous Overlap Notice -->
+        <div class="overlap-banner">
+          <svg class="icon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          <span><strong>Multi-Venue Parallel Tracks:</strong> Concurrent events take place simultaneously in dedicated venues (e.g. IT Garden, VVNCC Lab, Civil Garden, and Auditorium).</span>
+        </div>
+
+        <!-- Timeline Container (Rendered dynamically via script.js) -->
+        <div class="timeline-container" id="scheduleTimeline"></div>
+
+      </div>
+    </section>
+
+    <!-- Organizing Clubs Section -->
+    <!-- Organizing Clubs Section -->
+    <section id="clubs" class="section-clubs">
+      <div class="container">
+        
+        <div class="section-head">
+          <div class="kicker">ORGANIZING BODIES & STUDENT COMMITTEES</div>
+          <h2 class="section-title">Organizing Clubs</h2>
+          <p class="section-subtitle">
+            Tecnovision 2026 is produced and coordinated by the premier student technical and cultural societies at SATI Vidisha.
+          </p>
+        </div>
+
+        <!-- Clubs Grid -->
+        <div class="clubs-grid">
+          
+          <div class="club-card">
+            <div class="club-header">
+              <div class="club-icon-wrap amber">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
+              </div>
+              <div>
+                <h3 class="club-name">Club FLUX</h3>
+                <span class="club-tagline">Premier Robotics & Hardware Society</span>
+              </div>
+            </div>
+            <p class="club-desc">
+              SATI&apos;s renowned robotics collective responsible for engineering combat bots, walking linkages, and rover courses at the IT Garden Arena.
+            </p>
+            <div class="club-meta">
+              <span><strong>Events:</strong> Robo Rumble, Walking Bot, RoboRace</span>
+              <span><strong>Venue:</strong> IT Garden Arena & Mechanical Workshop</span>
+            </div>
+          </div>
+
+          <div class="club-card">
+            <div class="club-header">
+              <div class="club-icon-wrap cyan">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <div>
+                <h3 class="club-name">Coding Club</h3>
+                <span class="club-tagline">Software & Algorithmic Guild</span>
+              </div>
+            </div>
+            <p class="club-desc">
+              SATI&apos;s student coding collective fostering programming excellence, logic debugging, and competitive algorithm challenges at VVNCC Lab.
+            </p>
+            <div class="club-meta">
+              <span><strong>Events:</strong> Code Cracker (3 Dec, 10:30 AM)</span>
+              <span><strong>Venue:</strong> VVNCC Lab</span>
+            </div>
+          </div>
+
+          <div class="club-card">
+            <div class="club-header">
+              <div class="club-icon-wrap rose">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+              </div>
+              <div>
+                <h3 class="club-name">Swar</h3>
+                <span class="club-tagline">Official Music & Jamming Club</span>
+              </div>
+            </div>
+            <p class="club-desc">
+              The musical heartbeat of SATI organizing the sunset Jamming Session at the Civil Garden, bringing acoustic, vocal, and ensemble performers together.
+            </p>
+            <div class="club-meta">
+              <span><strong>Events:</strong> Jamming Session (2 Dec, 4:00 PM)</span>
+              <span><strong>Venue:</strong> Civil Garden Stage</span>
+            </div>
+          </div>
+
+          <div class="club-card">
+            <div class="club-header">
+              <div class="club-icon-wrap emerald">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <div>
+                <h3 class="club-name">RDC</h3>
+                <span class="club-tagline">Cultural & Dance Guild</span>
+              </div>
+            </div>
+            <p class="club-desc">
+              SATI&apos;s dynamic dance and cultural committee hosting the grand Dance Competition in the Smart Classroom.
+            </p>
+            <div class="club-meta">
+              <span><strong>Events:</strong> Dance Competition (3 Dec, 3:00 PM)</span>
+              <span><strong>Venue:</strong> Smart Classroom</span>
+            </div>
+          </div>
+
+          <div class="club-card">
+            <div class="club-header">
+              <div class="club-icon-wrap indigo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div>
+                <h3 class="club-name">SATI Technical & Innovation Council</h3>
+                <span class="club-tagline">Engineering Models & Academic Research</span>
+              </div>
+            </div>
+            <p class="club-desc">
+              Steering committee coordinating functional model exhibitions and technical paper presentation sessions across engineering departments.
+            </p>
+            <div class="club-meta">
+              <span><strong>Events:</strong> Model Presentation, Paper Presentation</span>
+              <span><strong>Venue:</strong> Kailash Satyarthi Auditorium & ECE Seminar Hall</span>
+            </div>
+          </div>
+
+          <div class="club-card">
+            <div class="club-header">
+              <div class="club-icon-wrap amber">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v8"/><path d="M8 12h8"/></svg>
+              </div>
+              <div>
+                <h3 class="club-name">SAE SATI Collegiate Club</h3>
+                <span class="club-tagline">Automotive & Mobility Engineering</span>
+              </div>
+            </div>
+            <p class="club-desc">
+              Supporting all-terrain rover track construction, vehicle dynamics, and timing systems for the RoboRace event at Mechanical Workshop Yard.
+            </p>
+            <div class="club-meta">
+              <span><strong>Events:</strong> RoboRace (Co-organizer)</span>
+              <span><strong>Venue:</strong> Mechanical Workshop Yard</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Registration Section with DYNAMIC Members Logic -->
+    <section id="register" class="section-register">
+      <div class="container">
+        
+        <div class="section-head">
+          <div class="kicker">PARTICIPANT ENROLLMENT PORTAL</div>
+          <h2 class="section-title">Festival Registration</h2>
+          <p class="section-subtitle">
+            Select an event and indicate the number of members. Input fields for additional teammates will reveal dynamically.
+          </p>
+        </div>
+
+        <div class="reg-layout">
+          
+          <!-- Registration Form -->
+          <div class="reg-form-card">
+            
+            <form id="festivalRegistrationForm">
+              
+              <!-- Event Selection & College -->
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="eventSelect">Select Event <span class="required">*</span></label>
+                  <select id="eventSelect" required>
+                    <option value="" disabled selected>Choose an event...</option>
+                    <!-- Populated dynamically -->
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="collegeInput">College / Institution <span class="required">*</span></label>
+                  <input type="text" id="collegeInput" value="Samrat Ashok Technological Institute (SATI), Vidisha" required>
+                </div>
+              </div>
+
+              <!-- Number of Members Selector (Dynamic Logic) -->
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="numMembersSelect">
+                    Number of Members <span class="required">*</span>
+                  </label>
+                  <select id="numMembersSelect" required>
+                    <option value="1">1 Member (Solo / Lead)</option>
+                    <option value="2">2 Members (Duo)</option>
+                    <option value="3">3 Members (Trio)</option>
+                    <option value="4">4 Members (Squad)</option>
+                  </select>
+                </div>
+
+                <!-- Team Name Field (Revealed dynamically if members > 1) -->
+                <div class="form-group" id="teamNameGroup" style="display: none;">
+                  <label for="teamNameInput">Team Name <span class="required">*</span></label>
+                  <input type="text" id="teamNameInput" placeholder="e.g. Zenith Innovators">
+                </div>
+              </div>
+
+              <!-- Member 1 Container (Always Visible) -->
+              <div class="member-fieldset" id="member1Fieldset">
+                <div class="fieldset-header">
+                  <span class="member-tag">Member 1 (Primary Contact / Lead)</span>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="m1_name">Full Name <span class="required">*</span></label>
+                    <input type="text" id="m1_name" placeholder="Full name" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="m1_email">Email Address <span class="required">*</span></label>
+                    <input type="email" id="m1_email" placeholder="name@domain.com" required>
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="m1_phone">Mobile Number (10 digits) <span class="required">*</span></label>
+                    <input type="tel" id="m1_phone" placeholder="10-digit mobile" pattern="[0-9]{10}" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="m1_roll">Student Roll / Enrollment No.</label>
+                    <input type="text" id="m1_roll" placeholder="e.g. 0108CS221045">
+                  </div>
+                </div>
+              </div>
+
+              <!-- Member 2 Container (Dynamically Revealed if members >= 2) -->
+              <div class="member-fieldset dynamic-member" id="member2Fieldset" style="display: none;">
+                <div class="fieldset-header">
+                  <span class="member-tag">Member 2 Details</span>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="m2_name">Full Name <span class="required">*</span></label>
+                    <input type="text" id="m2_name" placeholder="Member 2 full name">
+                  </div>
+                  <div class="form-group">
+                    <label for="m2_email">Email Address <span class="required">*</span></label>
+                    <input type="email" id="m2_email" placeholder="member2@domain.com">
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="m2_phone">Mobile Number (10 digits) <span class="required">*</span></label>
+                    <input type="tel" id="m2_phone" placeholder="10-digit mobile" pattern="[0-9]{10}">
+                  </div>
+                  <div class="form-group">
+                    <label for="m2_roll">Roll / Enrollment No.</label>
+                    <input type="text" id="m2_roll" placeholder="e.g. 0108ME221012">
+                  </div>
+                </div>
+              </div>
+
+              <!-- Member 3 Container (Dynamically Revealed if members >= 3) -->
+              <div class="member-fieldset dynamic-member" id="member3Fieldset" style="display: none;">
+                <div class="fieldset-header">
+                  <span class="member-tag">Member 3 Details</span>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="m3_name">Full Name <span class="required">*</span></label>
+                    <input type="text" id="m3_name" placeholder="Member 3 full name">
+                  </div>
+                  <div class="form-group">
+                    <label for="m3_email">Email Address <span class="required">*</span></label>
+                    <input type="email" id="m3_email" placeholder="member3@domain.com">
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="m3_phone">Mobile Number (10 digits) <span class="required">*</span></label>
+                    <input type="tel" id="m3_phone" placeholder="10-digit mobile" pattern="[0-9]{10}">
+                  </div>
+                  <div class="form-group">
+                    <label for="m3_roll">Roll / Enrollment No.</label>
+                    <input type="text" id="m3_roll" placeholder="e.g. 0108EE221034">
+                  </div>
+                </div>
+              </div>
+
+              <!-- Member 4 Container (Dynamically Revealed if members >= 4) -->
+              <div class="member-fieldset dynamic-member" id="member4Fieldset" style="display: none;">
+                <div class="fieldset-header">
+                  <span class="member-tag">Member 4 Details</span>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="m4_name">Full Name <span class="required">*</span></label>
+                    <input type="text" id="m4_name" placeholder="Member 4 full name">
+                  </div>
+                  <div class="form-group">
+                    <label for="m4_email">Email Address <span class="required">*</span></label>
+                    <input type="email" id="m4_email" placeholder="member4@domain.com">
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="m4_phone">Mobile Number (10 digits) <span class="required">*</span></label>
+                    <input type="tel" id="m4_phone" placeholder="10-digit mobile" pattern="[0-9]{10}">
+                  </div>
+                  <div class="form-group">
+                    <label for="m4_roll">Roll / Enrollment No.</label>
+                    <input type="text" id="m4_roll" placeholder="e.g. 0108EC221056">
+                  </div>
+                </div>
+              </div>
+
+              <!-- Special Notes -->
+              <div class="form-group">
+                <label for="specialNotesInput">Special Notes / Requirements</label>
+                <textarea id="specialNotesInput" rows="2" placeholder="e.g. Electrical socket needed for model demonstration / Stage prop requirements"></textarea>
+              </div>
+
+              <!-- Form Messages -->
+              <div id="formErrorMessage" class="form-alert error" style="display: none;"></div>
+
+              <!-- Submit Button -->
+              <button type="submit" class="btn-primary btn-submit" id="submitRegBtn">
+                <span>Submit Festival Registration</span>
+                <svg class="icon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+
+            </form>
+
+            <!-- Success Pass Output -->
+            <div id="registrationSuccessPass" class="success-pass-card" style="display: none;">
+              <div class="pass-header">
+                <div class="pass-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <div>
+                  <h3 class="pass-title">Registration Confirmed!</h3>
+                  <p class="pass-sub">Digital pass generated and persistently stored in festival database.</p>
+                </div>
+              </div>
+
+              <div class="pass-details" id="passDetailsContent"></div>
+
+              <div class="pass-actions">
+                <button type="button" class="btn-primary" onclick="window.print()">
+                  <svg class="icon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                  <span>Print Pass</span>
+                </button>
+                <button type="button" class="btn-outline" id="registerAnotherBtn">
+                  <span>Register Another Entry</span>
+                </button>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Campus Transit & Guidelines Sidebar -->
+          <div class="reg-sidebar">
+            <div class="sidebar-box">
+              <h3 class="box-title">
+                <svg class="icon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Campus Location & Access
+              </h3>
+              <p class="address-text">
+                <strong>Samrat Ashok Technological Institute (SATI)</strong><br>
+                Civil Lines, Vidisha, Madhya Pradesh – 464001
+              </p>
+              <div class="transit-note">
+                <svg class="icon-small text-amber" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                <span><strong>Railway Proximity:</strong> 1.5 km from Vidisha Railway Station. E-rickshaws connect directly to the SATI Main Gate.</span>
+              </div>
+            </div>
+
+            <div class="sidebar-box">
+              <h3 class="box-title">Important Delegate Notes</h3>
+              <ul class="bullet-list">
+                <li>Entry requires an official college photo ID card at the SATI main security gate.</li>
+                <li>Robotics participants must report to the Mechanical Workshop Yard pit by 08:30 AM for bot safety checks.</li>
+                <li>Music and dance performers must check in with their respective club desks 30 minutes before showtime.</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Campus & Contact Desk -->
+    <section id="contact" class="section-contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-info">
+            <h3 class="contact-title">SATI Tecnovision Help Desk</h3>
+            <p class="contact-desc">
+              Have queries regarding event scheduling, hardware specifications, or campus transit? Contact the organizing committee.
+            </p>
+            <div class="contact-items">
+              <div class="contact-item">
+                <svg class="icon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <span>tecnovision@satiengg.in</span>
+              </div>
+              <div class="contact-item">
+                <svg class="icon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span>+91 7592 250121 / +91 94251 88412</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact-sati-badge">
+            <img src="SATI logo jpg.jpg" alt="SATI Logo" class="footer-college-logo">
+            <div class="sati-label">Samrat Ashok Technological Institute<br><small>Autonomous Grant-in-Aid Institute · Vidisha (M.P.)</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-container">
+        <div class="footer-left">
+          <div class="footer-brand">TECNOVISION 2026 · SATI Vidisha</div>
+          <p class="footer-copy">&ldquo;Challenge the Vision. Change the World.&rdquo;</p>
+          <div class="footer-note">&copy; 2026 Samrat Ashok Technological Institute, Vidisha, Madhya Pradesh. All rights reserved.</div>
+        </div>
+        <div class="footer-links">
+          <a href="#hero">Home</a>
+          <a href="#events">Events</a>
+          <a href="#schedule">Schedule</a>
+          <a href="#clubs">Clubs</a>
+          <a href="#register">Register</a>
+          <button type="button" class="footer-login-btn" id="footerLoginBtn">SATI Admin Login</button>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- ADMIN DASHBOARD VIEW (Shown only upon successful login) -->
+  <div id="adminDashboardView" class="admin-dashboard-view" style="display: none;">
+    <div class="admin-navbar">
+      <div class="container admin-nav-content">
+        <div class="admin-brand">
+          <img src="SATI logo jpg.jpg" alt="SATI Logo" class="nav-college-logo">
+          <span class="admin-badge">ADMIN</span>
+          <span class="admin-title">SATI Club Administration Portal</span>
+        </div>
+        <div class="admin-controls">
+          <span class="admin-user-pill">satiengg.in</span>
+          <button type="button" class="btn-outline btn-sm" id="adminRefreshBtn">
+            <svg class="icon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+            <span>Refresh</span>
+          </button>
+          <button type="button" class="btn-danger btn-sm" id="adminLogoutBtn">
+            <svg class="icon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+            <span>Logout</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="container admin-body">
+      
+      <!-- Metrics Overview -->
+      <div class="admin-metrics-grid">
+        <div class="metric-card">
+          <div class="metric-num" id="adminTotalRegs">0</div>
+          <div class="metric-title">Total Registrations</div>
+          <div class="metric-sub">Submitted entries in database</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-num highlight-amber" id="adminTotalParticipants">0</div>
+          <div class="metric-title">Registered Participants</div>
+          <div class="metric-sub">Individual delegates + teammates</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-num highlight-cyan" id="adminActiveEvents">0</div>
+          <div class="metric-title">Active Events</div>
+          <div class="metric-sub">With active participant signups</div>
+        </div>
+      </div>
+
+      <!-- Event Breakdown (Categorized by specific events showing exactly how many people are registered) -->
+      <div class="admin-section-card">
+        <h3 class="admin-card-title">Registration Breakdown By Event</h3>
+        <p class="admin-card-sub">Real-time counts categorized by specific events from `registrations.json`.</p>
+        
+        <div class="event-stats-grid" id="adminEventStatsGrid">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <!-- Registrations Records Table -->
+      <div class="admin-section-card">
+        <div class="table-head-bar">
+          <div>
+            <h3 class="admin-card-title">All Submitted Registrations</h3>
+            <p class="admin-card-sub">Detailed breakdown of all teams and dynamic member submissions.</p>
+          </div>
+          <button type="button" class="btn-outline btn-sm" id="backToSiteBtn">
+            Return to Public Site
+          </button>
+        </div>
+
+        <div class="table-responsive">
+          <table class="data-table" id="adminRegistrationsTable">
+            <thead>
+              <tr>
+                <th>Pass ID</th>
+                <th>Event Name</th>
+                <th>College</th>
+                <th>Team Name</th>
+                <th>Members Count</th>
+                <th>Primary Contact</th>
+                <th>Teammates</th>
+                <th>Timestamp</th>
+              </tr>
+            </thead>
+            <tbody id="adminTableBody">
+              <!-- Populated dynamically -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Event Details Popup Modal -->
+  <div class="modal-backdrop" id="eventModalBackdrop" style="display: none;">
+    <div class="modal-card" id="eventModalCard" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <div>
+          <div class="modal-meta" id="modalEventMeta"></div>
+          <h2 class="modal-title" id="modalEventTitle"></h2>
+        </div>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body" id="modalEventBody"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn-outline" id="modalDismissBtn">Close</button>
+        <button type="button" class="btn-primary" id="modalRegisterBtn">Register for this Event</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SATI Admin Login Modal -->
+  <div class="modal-backdrop" id="loginModalBackdrop" style="display: none;">
+    <div class="modal-card login-modal-card" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <div>
+          <span class="login-badge">SATI INTERNAL PORTAL</span>
+          <h2 class="modal-title">Club Admin Login</h2>
+        </div>
+        <button type="button" class="modal-close" id="loginModalCloseBtn" aria-label="Close modal">&times;</button>
+      </div>
+
+      <form id="adminLoginForm">
+        <div class="modal-body">
+          <p class="login-intro">
+            Log in to view live registration records and participant breakdowns.
+          </p>
+
+          <div class="form-group">
+            <label for="adminIdInput">Administrator ID <span class="required">*</span></label>
+            <input type="text" id="adminIdInput" placeholder="satiengg.in" required autocomplete="username">
+          </div>
+
+          <div class="form-group">
+            <label for="adminPasswordInput">Password <span class="required">*</span></label>
+            <input type="password" id="adminPasswordInput" placeholder="Enter password" required autocomplete="current-password">
+          </div>
+
+          <div class="login-hint">
+            <strong>Prototype Credentials:</strong><br>
+            ID: <code class="code-pill">satiengg.in</code> &middot; Password: <code class="code-pill">12345678</code>
+          </div>
+
+          <div id="loginErrorMessage" class="form-alert error" style="display: none;"></div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn-outline" id="loginDismissBtn">Cancel</button>
+          <button type="submit" class="btn-primary" id="loginSubmitBtn">Authenticate &amp; Open Dashboard</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

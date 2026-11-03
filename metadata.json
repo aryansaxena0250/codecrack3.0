@@ -1,0 +1,6 @@
+{
+  "name": "TECNOVISION 2026 | SATI Vidisha Annual Tech Fest",
+  "description": "Official website for TECNOVISION 2026 at Samrat Ashok Technological Institute (SATI), Vidisha. Challenge the Vision. Change the World.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
